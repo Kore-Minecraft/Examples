@@ -1,14 +1,15 @@
 {
 	"pack": {
 		"description": "More Apples recreated using Kore, inspired by Stoupy51 MoreApples",
-		"min_format": [
-			121,
-			0
-		],
+		"min_format": 61,
 		"max_format": [
 			121,
 			0
 		],
-		"pack_format": 121
+		"pack_format": 121,
+		"supported_formats": {
+			"min_inclusive": 61,
+			"max_inclusive": 121
+		}
 	}
 }

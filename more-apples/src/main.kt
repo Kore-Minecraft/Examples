@@ -14,6 +14,7 @@ import io.github.ayfri.kore.generated.ContextKeySets
 import io.github.ayfri.kore.generated.Enchantments
 import io.github.ayfri.kore.generated.Items
 import io.github.ayfri.kore.pack.pack
+import io.github.ayfri.kore.pack.packFormat
 
 private fun Predicate.withSilkTouchShears() = anyOf {
 	matchTool(Items.SHEARS)
@@ -35,7 +36,7 @@ fun main() {
 		iconPath("more-apples/pack.png")
 
 		pack {
-			supportedFormats(min = 61)
+			minFormat = packFormat(61)
 			description = textComponent("More Apples recreated using Kore, inspired by Stoupy51 MoreApples")
 		}
 
