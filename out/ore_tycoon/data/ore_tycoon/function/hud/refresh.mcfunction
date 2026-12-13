@@ -18,9 +18,9 @@ scoreboard players display numberformat $4 ot.sidebar fixed {type:nbt,color:yell
 scoreboard players set $6 ot.sidebar -6
 scoreboard players display name $6 ot.sidebar {type:text,color:gray,text:Level}
 scoreboard players display numberformat $6 ot.sidebar fixed [{type:text,text:""},{type:score,color:white,score:{name:"#level",objective:"ot.data"}},{type:text,color:dark_gray,text:"/8"}]
-execute if score #stars ot.data matches 1.. run function ore_tycoon:generated_scopes/generated_a1272459
+execute if score #stars ot.data matches 1.. run function ore_tycoon:generated_scopes/refresh_a1272459
 execute unless score #stars ot.data matches 1.. run scoreboard players reset $7 ot.sidebar
-execute if score #frenzy ot.data matches 1.. run function ore_tycoon:generated_scopes/generated_ce6eba85
+execute if score #frenzy ot.data matches 1.. run function ore_tycoon:generated_scopes/refresh_ce6eba85
 execute unless score #frenzy ot.data matches 1.. run scoreboard players reset $8 ot.sidebar
 execute if score #level ot.data matches 1 run function ore_tycoon:hud/bar_stone
 execute if score #level ot.data matches 2 run function ore_tycoon:hud/bar_coal

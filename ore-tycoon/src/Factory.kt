@@ -10,6 +10,7 @@ import io.github.ayfri.kore.arguments.types.literals.self
 import io.github.ayfri.kore.arguments.types.resources.BlockArgument
 import io.github.ayfri.kore.commands.data
 import io.github.ayfri.kore.commands.execute.execute
+import io.github.ayfri.kore.commands.FillOption
 import io.github.ayfri.kore.commands.fill
 import io.github.ayfri.kore.commands.forceLoad
 import io.github.ayfri.kore.commands.function
@@ -109,8 +110,8 @@ class Factory(dataPack: DataPack) {
 	 */
 	val clear = dataPack.function("clear", directory = "factory") {
 		kill(Entities.all)
-		fill(vec3(-REACH, FLOOR_Y - ISLAND_DEPTH - 2, -REACH), vec3(REACH, FLOOR_Y - 2, REACH), Blocks.AIR, strict = true)
-		fill(vec3(-REACH, FLOOR_Y - 1, -REACH), vec3(REACH, FLOOR_Y + 8, REACH), Blocks.AIR, strict = true)
+		fill(vec3(-REACH, FLOOR_Y - ISLAND_DEPTH - 2, -REACH), vec3(REACH, FLOOR_Y - 2, REACH), Blocks.AIR, FillOption.STRICT)
+		fill(vec3(-REACH, FLOOR_Y - 1, -REACH), vec3(REACH, FLOOR_Y + 8, REACH), Blocks.AIR, FillOption.STRICT)
 	}
 
 	private val blocks = dataPack.function("blocks", directory = "factory") {
